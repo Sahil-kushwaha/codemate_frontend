@@ -86,6 +86,7 @@ function ProblemPage() {
     setOutput(null);
 
     const result = await executeCode(selectedLanguage, code);
+    console.log(result)
     setOutput(result);
     setIsRunning(false);
 
